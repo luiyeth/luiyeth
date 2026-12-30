@@ -32,6 +32,13 @@ Un servidor MCP que deja a Claude, Cursor o ChatGPT ver la pantalla, hacer clic 
 
 <br>
 
+<a href="https://luiyeth.todaps.com/donar/"><img src="img/cafe.webp" width="100%" alt="Invítame un café: si algo de lo que hago te sirvió, apóyame con lo que gustes"></a>
+
+El gatito y yo te lo agradecemos.<br>
+[Elegir cómo donar](https://luiyeth.todaps.com/donar/) · [Donate in English](https://luiyeth.todaps.com/donar/?lang=en)
+
+<br>
+
 ¿Tienes una idea? [Escríbeme por WhatsApp](https://wa.me/5214251084513?text=Hola%20Luiyeth%2C%20vi%20tu%20GitHub%20y%20quiero%20cotizar%20un%20proyecto.) y la platicamos.
 
 [Mi página](https://luiyeth.todaps.com/) · [TodAps](https://todaps.com/) · [Instagram](https://www.instagram.com/_luiyeth/) · [Claude](https://claude.ai/u/luiyeth)
